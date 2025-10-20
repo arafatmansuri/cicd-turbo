@@ -6,13 +6,6 @@
     },
     "build:styles": {
       "outputs": ["dist/**"]
-    },
-    "dev": {
-      "with": ["dev:styles"]
-    },
-    "dev:styles": {
-      "cache": false,
-      "persistent": true
     }
   }
 }
